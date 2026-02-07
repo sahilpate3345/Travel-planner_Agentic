@@ -1,0 +1,27 @@
+# Core
+python-dotenv>=1.0.1
+
+# CrewAI
+crewai==1.9.3
+crewai-tools==1.9.3
+
+# LLM Provider (Groq via LiteLLM)
+groq>=1.0.0
+litellm>=1.81.0
+
+# Search Tool (DuckDuckGo)
+duckduckgo-search>=8.1.1
+ddgs>=0.15.0
+
+# LangChain (needed by CrewAI tools)
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# Web + App
+streamlit>=1.32.0
+requests>=2.32.0
+
+# Data & Validation
+pydantic>=2.5.0
+typing-extensions>=4.11.0
+
